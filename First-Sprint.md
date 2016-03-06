@@ -10,7 +10,7 @@
    
    
 ####UML: 
-<img src="https://github.com/tecnico-softeng/es16tg_21-project/blob/master/info/drive.png">
+<a href="https://github.com/tecnico-softeng/es16tg_21-project/blob/master/info/drive.png"><img src="https://github.com/tecnico-softeng/es16tg_21-project/blob/master/info/drive.png"></a>
   
 ####Backlog:  
 
