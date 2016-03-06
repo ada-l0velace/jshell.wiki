@@ -1,12 +1,16 @@
  
       
 ####Members:
-[77939 Daniel Leitão] (https://github.com/nucleardannyd), &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [76398 Ricardo Campos] (https://github.com/lolstorm92), &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [77998 Carlos Gonçalves] (https://github.com/Yommere),   
-[77991 Miguel Francisco] (https://github.com/chicorexia),&nbsp; [77980 Inês Ferreira] (https://github.com/inestormenta), &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [79767 Pedro Brás] (https://github.com/qwelas)   
+[77939 Daniel Leitão] (https://github.com/nucleardannyd),  
+[76398 Ricardo Campos] (https://github.com/lolstorm92),  
+[77998 Carlos Gonçalves] (https://github.com/Yommere),   
+[77991 Miguel Francisco] (https://github.com/chicorexia),  
+[77980 Inês Ferreira] (https://github.com/inestormenta),   
+[79767 Pedro Brás] (https://github.com/qwelas)   
    
    
 ####UML: 
-![UML Link](https://github.com/tecnico-softeng/es16tg_21-project/blob/master/info/drive.png?raw=true)  
+<img src="https://github.com/tecnico-softeng/es16tg_21-project/blob/master/info/drive.png">
   
 ####Backlog:  
 
@@ -20,7 +24,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8.  Username Validation [#8] (https://github.com/tecnico-softeng/es16tg_21-project/issues/8)    
 
 
-####Planing: Week 02-03 to 09-03
+####Planning: Week 02-03 to 09-03
 | Number | Wed | Thu | Fri | Sat | Sun | Mon | Tue | To-Do     | Done |    
 | ------ |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---------:|:----:|    
 | 77939  |  1  |  0  |  0  |  4  |  0  |  0  |  0  | [#4] (https://github.com/tecnico-softeng/es16tg_21-project/issues/4)      |      |   
