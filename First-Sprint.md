@@ -1,5 +1,3 @@
- 
-      
 ####Members:
 [77939 Daniel Leitão] (https://github.com/nucleardannyd),  
 [76398 Ricardo Campos] (https://github.com/lolstorm92),  
