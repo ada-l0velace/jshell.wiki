@@ -1,7 +1,4 @@
-Welcome to the es16tg_21-project wiki First Sprint!   
-The main goal of this project is to support and to manage a transactional filesystem, in order to manage various types of files such as text, apps and links.
-       
-     
+ 
       
 **Members:** [77939 Daniel Leitão] (https://github.com/nucleardannyd), &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [76398 Ricardo Campos] (https://github.com/lolstorm92), &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [77998 Carlos Gonçalves] (https://github.com/Yommere),   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[77991 Miguel Francisco] (https://github.com/chicorexia),&nbsp; [77980 Inês Ferreira] (https://github.com/inestormenta), &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [79767 Pedro Brás] (https://github.com/qwelas)   
@@ -12,23 +9,23 @@ The main goal of this project is to support and to manage a transactional filesy
   
 ####Backlog:  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.  [Specify DML [#1]] (https://github.com/tecnico-softeng/es16tg_21-project/issues/1)   
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.  [Exceptions [#2]] (https://github.com/tecnico-softeng/es16tg_21-project/issues/2)    
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.  [Import XML [#3]] (https://github.com/tecnico-softeng/es16tg_21-project/issues/3)     
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.  [Export XML [#4]] (https://github.com/tecnico-softeng/es16tg_21-project/issues/4)    
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.  [List Directory[#5]] (https://github.com/tecnico-softeng/es16tg_21-project/issues/5)    
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.  [Read File Content [#6]] (https://github.com/tecnico-softeng/es16tg_21-project/issues/6)    
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7.  [Delete File (or Empty Directory) [#7]] (https://github.com/tecnico-softeng/es16tg_21-project/issues/7)    
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8.  [Username Validation [#8]] (https://github.com/tecnico-softeng/es16tg_21-project/issues/8)    
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.  Specify DML [#1] (https://github.com/tecnico-softeng/es16tg_21-project/issues/1)   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.  Exceptions [#2] (https://github.com/tecnico-softeng/es16tg_21-project/issues/2)    
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.  Import XML [#3] (https://github.com/tecnico-softeng/es16tg_21-project/issues/3)     
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.  Export XML [#4] (https://github.com/tecnico-softeng/es16tg_21-project/issues/4)    
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.  List Directory [#5] (https://github.com/tecnico-softeng/es16tg_21-project/issues/5)    
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.  Read File Content [#6] (https://github.com/tecnico-softeng/es16tg_21-project/issues/6)    
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7.  Delete File (or Empty Directory) [#7] (https://github.com/tecnico-softeng/es16tg_21-project/issues/7)    
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8.  Username Validation [#8] (https://github.com/tecnico-softeng/es16tg_21-project/issues/8)    
 
 
-####Planing: Semana 02-03 a 09-03
-| Number | Wed | Thu | Fri | Sat | Sun | Mon | Tue | To-Do | Done |    
-| ------ |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:-----:|:----:|    
-| 77939  |  1  |  0  |  0  |  4  |  0  |  0  |  0  | [#4]  |      |   
-| 76398  |  0  |  0  |  3  |  1  |  0  |  0  |  0  | [#3]  | [#1] |  
-| 77998  |  0  |  0  |  0  |  0  |  0  |  0  |  0  | [#7]  |      |  
-| 77991  |  0  |  0  |  0  |  0  |  0  |  0  |  0  | [#6]  |      |  
-| 77980  |  0  |  0  |  0  |  0  |  0  |  0  |  0  | [#5]  |      |  
-| 79767  |  0  |  0  |  0  |  0  |  0  |  0  |  0  | [#8]  |      |  
+####Planing: Week 02-03 to 09-03
+| Number | Wed | Thu | Fri | Sat | Sun | Mon | Tue | To-Do     | Done |    
+| ------ |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---------:|:----:|    
+| 77939  |  1  |  0  |  0  |  4  |  0  |  0  |  0  | [#4] (https://github.com/tecnico-softeng/es16tg_21-project/issues/4)      |      |   
+| 76398  |  0  |  0  |  3  |  1  |  0  |  0  |  2  | [#3] (https://github.com/tecnico-softeng/es16tg_21-project/issues/3) [#1] (https://github.com/tecnico-softeng/es16tg_21-project/issues/1)  |      |  
+| 77998  |  0  |  0  |  0  |  0  |  0  |  0  |  0  | [#7]  (https://github.com/tecnico-softeng/es16tg_21-project/issues/7)    |      |  
+| 77991  |  0  |  0  |  0  |  0  |  0  |  0  |  0  | [#6] (https://github.com/tecnico-softeng/es16tg_21-project/issues/6)      |      |  
+| 77980  |  0  |  0  |  0  |  0  |  0  |  0  |  0  | [#5] (https://github.com/tecnico-softeng/es16tg_21-project/issues/5)     |      |  
+| 79767  |  0  |  0  |  0  |  0  |  0  |  0  |  0  | [#8] (https://github.com/tecnico-softeng/es16tg_21-project/issues/8)     |      |  
 
