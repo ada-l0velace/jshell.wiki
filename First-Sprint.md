@@ -20,6 +20,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.  Read File Content [#6] (https://github.com/tecnico-softeng/es16tg_21-project/issues/6)    
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7.  Delete File (or Empty Directory) [#7] (https://github.com/tecnico-softeng/es16tg_21-project/issues/7)    
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8.  Username Validation [#8] (https://github.com/tecnico-softeng/es16tg_21-project/issues/8)    
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9.  Implement Singleton Manager [#9] (https://github.com/tecnico-softeng/es16tg_21-project/issues/9)    
 
 
 ####Planning: Week 02-03 to 09-03
