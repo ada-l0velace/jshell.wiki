@@ -5,6 +5,6 @@ UML class diagram of class domain: [Class Diagram] (https://github.com/tecnico-s
 
 Project Management:  
    
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1. [First Sprint] (https://github.com/tecnico-softeng/es16tg_21-project/wiki/First-Sprint)   
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2. [Second Sprint] (https://github.com/tecnico-softeng/es16tg_21-project/wiki/Second-Sprint)   
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3. [Third Sprint] (https://github.com/tecnico-softeng/es16tg_21-project/wiki/Third-Sprint)   
+1. [First Sprint] (https://github.com/tecnico-softeng/es16tg_21-project/wiki/First-Sprint)   
+2. [Second Sprint] (https://github.com/tecnico-softeng/es16tg_21-project/wiki/Second-Sprint)   
+3. [Third Sprint] (https://github.com/tecnico-softeng/es16tg_21-project/wiki/Third-Sprint)   
