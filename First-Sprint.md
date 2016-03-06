@@ -18,7 +18,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.  Exceptions [#2] (https://github.com/tecnico-softeng/es16tg_21-project/issues/2)    
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.  Import XML [#3] (https://github.com/tecnico-softeng/es16tg_21-project/issues/3)     
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.  Export XML [#4] (https://github.com/tecnico-softeng/es16tg_21-project/issues/4)    
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.  List Directory [#5] (https://github.com/tecnico-softeng/es16tg_21-project/issues/5)    
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.  List Directory [#5] (https://github.com/tecnico-softeng/es16tg_21-project/issues/5) [#2] (https://github.com/tecnico-softeng/es16tg_21-project/issues/2)    
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.  Read File Content [#6] (https://github.com/tecnico-softeng/es16tg_21-project/issues/6)    
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7.  Delete File (or Empty Directory) [#7] (https://github.com/tecnico-softeng/es16tg_21-project/issues/7)    
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8.  Username Validation [#8] (https://github.com/tecnico-softeng/es16tg_21-project/issues/8)    
