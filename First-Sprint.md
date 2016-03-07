@@ -31,5 +31,5 @@
 | 77998  |  0  |  0  |  0  |  0  |  2  |  1  |  2  | [#7]  (https://github.com/tecnico-softeng/es16tg_21-project/issues/7)    |      |  
 | 77991  |  0  |  0  |  0  |  0  |  5  |  3  |  0  | [#6] (https://github.com/tecnico-softeng/es16tg_21-project/issues/6)      |      |  
 | 77980  |  0  |  0  |  0  |  0  |  3  |  2  |  2  | [#5] (https://github.com/tecnico-softeng/es16tg_21-project/issues/5) [#2] (https://github.com/tecnico-softeng/es16tg_21-project/issues/2)    |      |  
-| 79767  | 1  |  0  |  0  |  3  |  3  |  2  |  0  | [#8] (https://github.com/tecnico-softeng/es16tg_21-project/issues/8)     |      |  
+| 79767  | 1  |  0  |  0  |  2  |  0 |  0  |  3  | [#8] (https://github.com/tecnico-softeng/es16tg_21-project/issues/8)     |      |  
 
