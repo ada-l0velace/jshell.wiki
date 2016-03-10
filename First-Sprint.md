@@ -37,7 +37,7 @@
 ###Retrospective: Week 02-03 to 09-03
 77939 - 
 
-76398 - Both issues were completed on this planning week but the code wasn't tested on #3
+76398 - Both issues were completed on this planning week but the code wasn't tested on [#3] (https://github.com/tecnico-softeng/es16tg_21-project/issues/3) [#1] (https://github.com/tecnico-softeng/es16tg_21-project/issues/1)
 
 77998 -
 
