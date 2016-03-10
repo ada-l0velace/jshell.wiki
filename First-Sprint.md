@@ -28,7 +28,7 @@
 | Number | Wed | Thu | Fri | Sat | Sun | Mon | Tue | To-Do     | Done |    
 | ------ |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---------:|:----:|    
 | 77939  |  1  |  0  |  0  |  4  |  1  |  2  |  1  | [#4] (https://github.com/tecnico-softeng/es16tg_21-project/issues/4)      |      |   
-| 76398  |  0  |  0  |  3  |  1  |  1  |  2  |  1  | [#3] (https://github.com/tecnico-softeng/es16tg_21-project/issues/3) [#1] (https://github.com/tecnico-softeng/es16tg_21-project/issues/1)  | [#1] (https://github.com/tecnico-softeng/es16tg_21-project/issues/1) [#3] (https://github.com/tecnico-softeng/es16tg_21-project/issues/3)  |  
+| 76398  |  0  |  0  |  3  |  1  |  1  |  2  |  1  | [#3] (https://github.com/tecnico-softeng/es16tg_21-project/issues/3) [#1] (https://github.com/tecnico-softeng/es16tg_21-project/issues/1)  | [#1] (https://github.com/tecnico-softeng/es16tg_21-project/issues/1)  |  
 | 77998  |  0  |  0  |  0  |  0  |  2  |  1  |  2  | [#7]  (https://github.com/tecnico-softeng/es16tg_21-project/issues/7)    |      |  
 | 77991  |  0  |  0  |  0  |  0  |  5  |  3  |  0  | [#6] (https://github.com/tecnico-softeng/es16tg_21-project/issues/6)      |      |  
 | 77980  |  0  |  0  |  0  |  0  |  3  |  2  |  2  | [#5] (https://github.com/tecnico-softeng/es16tg_21-project/issues/5) [#2] (https://github.com/tecnico-softeng/es16tg_21-project/issues/2)    |      |  
@@ -37,7 +37,7 @@
 ###Retrospective: Week 02-03 to 09-03
 77939 - 
 
-76398 - Both issues were completed on this planning week but the code wasn't tested on [#3] (https://github.com/tecnico-softeng/es16tg_21-project/issues/3) [#1] (https://github.com/tecnico-softeng/es16tg_21-project/issues/1)
+76398 - Both issues were completed on this planning week but the code wasn't tested on [#3] (https://github.com/tecnico-softeng/es16tg_21-project/issues/3)
 
 77998 -
 
