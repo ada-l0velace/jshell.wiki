@@ -37,7 +37,7 @@
 ###Retrospective: Week 02-03 to 09-03
 77939 - 
 
-76398 - Both issues were completed on this planning week.
+76398 - Both issues were completed on this planning week but the code wasn't tested.
 
 77998 -
 
