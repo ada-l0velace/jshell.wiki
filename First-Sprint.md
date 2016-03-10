@@ -34,3 +34,15 @@
 | 77980  |  0  |  0  |  0  |  0  |  3  |  2  |  2  | [#5] (https://github.com/tecnico-softeng/es16tg_21-project/issues/5) [#2] (https://github.com/tecnico-softeng/es16tg_21-project/issues/2)    |      |  
 | 79767  | 1  |  0  |  0  |  2  |  0 |  3  |  3  | [#8] (https://github.com/tecnico-softeng/es16tg_21-project/issues/8) [#10] (https://github.com/tecnico-softeng/es16tg_21-project/issues/10)    | [#8] (https://github.com/tecnico-softeng/es16tg_21-project/issues/8) [#10] (https://github.com/tecnico-softeng/es16tg_21-project/issues/10)      |  
 
+###Retrospective: Week 02-03 to 09-03
+77939 - 
+
+76398 - Both issues were completed on this planning week.
+
+77998 -
+
+77991 -
+
+77980 -
+
+79767 -
