@@ -28,12 +28,12 @@
    9.5.  Manager can ImportXml. [#15] (https://github.com/tecnico-softeng/es16tg_21-project/issues/15)     
    9.6.  Manager can ExportXml. [#16] (https://github.com/tecnico-softeng/es16tg_21-project/issues/16)     
    9.7.  Manager has a static logger. [#17] (https://github.com/tecnico-softeng/es16tg_21-project/issues/17)     
-   9.8.  Manager can get /home folder [#23] (https://github.com/tecnico-softeng/es16tg_21-project/issues/23)     
-   9.9.  RootDirectory Manager [#23] (https://github.com/tecnico-softeng/es16tg_21-project/issues/23)     
+   9.8.  RootDirectory Manager [#21] (https://github.com/tecnico-softeng/es16tg_21-project/issues/21)     
+   9.9.  Manager can get /home folder [#23] (https://github.com/tecnico-softeng/es16tg_21-project/issues/23)     
 10.  File has a unique ID [#18] (https://github.com/tecnico-softeng/es16tg_21-project/issues/10)     
 10.  File and Directory names must not contain [#19] (https://github.com/tecnico-softeng/es16tg_21-project/issues/19)     
 10.  Files must be unique in the same directory [#20] (https://github.com/tecnico-softeng/es16tg_21-project/issues/20)     
-10.  Implement SuperUser [#21] (https://github.com/tecnico-softeng/es16tg_21-project/issues/10)     
+10.  Implement Link file can find the path [#22] (https://github.com/tecnico-softeng/es16tg_21-project/issues/22)     
 
 
 ####Planning: Week 02-03 to 09-03
