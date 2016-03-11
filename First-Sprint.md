@@ -12,17 +12,24 @@
   
 ####Backlog:  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.  Specify DML [#1] (https://github.com/tecnico-softeng/es16tg_21-project/issues/1)   
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2.  Exceptions [#2] (https://github.com/tecnico-softeng/es16tg_21-project/issues/2)    
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3.  Import XML [#3] (https://github.com/tecnico-softeng/es16tg_21-project/issues/3)     
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.  Export XML [#4] (https://github.com/tecnico-softeng/es16tg_21-project/issues/4)    
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5.  List Directory [#5] (https://github.com/tecnico-softeng/es16tg_21-project/issues/5) [#2] (https://github.com/tecnico-softeng/es16tg_21-project/issues/2)    
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6.  Read File Content [#6] (https://github.com/tecnico-softeng/es16tg_21-project/issues/6)    
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7.  Delete File (or Empty Directory) [#7] (https://github.com/tecnico-softeng/es16tg_21-project/issues/7)    
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8.  Username Validation [#8] (https://github.com/tecnico-softeng/es16tg_21-project/issues/8)    
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9.  Implement Singleton Manager [#9] (https://github.com/tecnico-softeng/es16tg_21-project/issues/9)    
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;10.  Implement SuperUser [#10] (https://github.com/tecnico-softeng/es16tg_21-project/issues/10)     
-
+1.  Specify DML [#1] (https://github.com/tecnico-softeng/es16tg_21-project/issues/1)   
+2.  Exceptions [#2] (https://github.com/tecnico-softeng/es16tg_21-project/issues/2)    
+3.  Import XML [#3] (https://github.com/tecnico-softeng/es16tg_21-project/issues/3)     
+4.  Export XML [#4] (https://github.com/tecnico-softeng/es16tg_21-project/issues/4)    
+5.  List Directory [#5] (https://github.com/tecnico-softeng/es16tg_21-project/issues/5) [#2] (https://github.com/tecnico-softeng/es16tg_21-project/issues/2)    
+6.  Read File Content [#6] (https://github.com/tecnico-softeng/es16tg_21-project/issues/6)    
+7.  Delete File (or Empty Directory) [#7] (https://github.com/tecnico-softeng/es16tg_21-project/issues/7)    
+8.  Username Validation [#8] (https://github.com/tecnico-softeng/es16tg_21-project/issues/8)    
+9.  Implement Singleton Manager [#9] (https://github.com/tecnico-softeng/es16tg_21-project/issues/9)    
+   9.1.  Manager can get his instance. [#11] (https://github.com/tecnico-softeng/es16tg_21-project/issues/10)     
+   9.2.  Manager creates users. [#12] (https://github.com/tecnico-softeng/es16tg_21-project/issues/10)     
+   9.3.  Manager deletes users. [#13] (https://github.com/tecnico-softeng/es16tg_21-project/issues/10)     
+   9.4.  Manager can check if a user exists. [#14] (https://github.com/tecnico-softeng/es16tg_21-project/issues/10)     
+   9.5.  Manager can ImportXml. [#15] (https://github.com/tecnico-softeng/es16tg_21-project/issues/10)     
+   9.6.  Manager can ExportXml. [#16] (https://github.com/tecnico-softeng/es16tg_21-project/issues/10)     
+   9.7.  Manager has a static logger. [#17] (https://github.com/tecnico-softeng/es16tg_21-project/issues/10)     
+   9.8.  Manager can get /home folder [#23] (https://github.com/tecnico-softeng/es16tg_21-project/issues/10)     
+10.  Implement SuperUser [#10] (https://github.com/tecnico-softeng/es16tg_21-project/issues/10)     
 
 ####Planning: Week 02-03 to 09-03
 | Number | Wed | Thu | Fri | Sat | Sun | Mon | Tue | To-Do     | Done |    
