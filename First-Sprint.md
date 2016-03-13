@@ -57,7 +57,7 @@
 
 77980 -
 
-79767 -
+79767 - Both issues were completed on this planning week.
 
 ####Planning: Week 09-03 to 14-03
 | Number | Wed | Thu | Fri | Sat | Sun | Mon  | To-Do     | Done |    
