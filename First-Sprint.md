@@ -67,4 +67,4 @@
 | 77998  |  0  |  0  |  0  |  0  |  0  |  0  |     |      |  
 | 77991  |  0  |  0  |  0  |  0  |  0  |  0  |       |      |  
 | 77980  |  0  |  0  |  0  |  0  |  0  |  0  |     |      |  
-| 79767  | 0  |  0  |  0  |  0  |  0 |  0  |     |       |  
+| 79767  | 0  |  0  |  2  |  3  |  1 |  2  |  [#18] (https://github.com/tecnico-softeng/es16tg_21-project/issues/18)   | [#18] (https://github.com/tecnico-softeng/es16tg_21-project/issues/18)    |  
