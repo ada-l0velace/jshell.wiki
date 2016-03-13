@@ -53,7 +53,7 @@
 
 77998 -
 
-77991 -
+77991 - All the issues were completed on this planning. All code for this issues was tested.
 
 77980 -
 
