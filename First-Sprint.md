@@ -63,7 +63,7 @@
 | Number | Wed | Thu | Fri | Sat | Sun | Mon  | To-Do     | Done |    
 | ------ |:---:|:---:|:---:|:---:|:---:|:---:|:---------:|:----:|    
 | 77939  |  0  |  0  |  0  |  0  |  0  |  0  |       |      |   
-| 76398  |  2  |  1  |  3  |  3  |  1  |  0  | [#15] (https://github.com/tecnico-softeng/es16tg_21-project/issues/15) [#3] (https://github.com/tecnico-softeng/es16tg_21-project/issues/3) [#21] (https://github.com/tecnico-softeng/es16tg_21-project/issues/21)   | [#15] (https://github.com/tecnico-softeng/es16tg_21-project/issues/15) [#3] (https://github.com/tecnico-softeng/es16tg_21-project/issues/3) [#21] (https://github.com/tecnico-softeng/es16tg_21-project/issues/21)  |  
+| 76398  |  2  |  1  |  3  |  3  |  1  |  0  | [#15] (https://github.com/tecnico-softeng/es16tg_21-project/issues/15) [#3] (https://github.com/tecnico-softeng/es16tg_21-project/issues/3) [#21] (https://github.com/tecnico-softeng/es16tg_21-project/issues/21) [#24] (https://github.com/tecnico-softeng/es16tg_21-project/issues/24)   | [#15] (https://github.com/tecnico-softeng/es16tg_21-project/issues/15) [#3] (https://github.com/tecnico-softeng/es16tg_21-project/issues/3) [#21] (https://github.com/tecnico-softeng/es16tg_21-project/issues/21) [#24] (https://github.com/tecnico-softeng/es16tg_21-project/issues/24)  |  
 | 77998  |  0  |  0  |  0  |  0  |  0  |  0  |     |      |  
 | 77991  |  0  |  0  |  0  |  0  |  0  |  0  |       |      |  
 | 77980  |  0  |  0  |  0  |  0  |  0  |  0  |     |      |  
