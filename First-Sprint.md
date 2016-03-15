@@ -47,7 +47,7 @@
 | 79767  | 1  |  0  |  0  |  2  |  0 |  3  |  3  | [#8] (https://github.com/tecnico-softeng/es16tg_21-project/issues/8) [#10] (https://github.com/tecnico-softeng/es16tg_21-project/issues/10)    | [#8] (https://github.com/tecnico-softeng/es16tg_21-project/issues/8) [#10] (https://github.com/tecnico-softeng/es16tg_21-project/issues/10)      |  
 
 ###Retrospective: Week 02-03 to 09-03
-77939 - 
+77939 - ExportXml was almost completed, missing only on the Manager, App and PlainFile classes due to problems on those classes
 
 76398 - Both issues were completed on this planning week but the code wasn't tested on [#3] (https://github.com/tecnico-softeng/es16tg_21-project/issues/3)
 
@@ -62,7 +62,7 @@
 ####Planning: Week 09-03 to 14-03
 | Number | Wed | Thu | Fri | Sat | Sun | Mon  | To-Do     | Done |    
 | ------ |:---:|:---:|:---:|:---:|:---:|:---:|:---------:|:----:|    
-| 77939  |  0  |  0  |  0  |  0  |  0  |  0  |       |      |   
+| 77939  |  0  |  0  |  0  |  0  |  0  |  0  |  [#4] (https://github.com/tecnico-softeng/es16tg_21-project/issues/4) [#23] (https://github.com/tecnico-softeng/es16tg_21-project/issues/23)  [#22] (https://github.com/tecnico-softeng/es16tg_21-project/issues/22) [#16] (https://github.com/tecnico-softeng/es16tg_21-project/issues/16)      |   [#4] (https://github.com/tecnico-softeng/es16tg_21-project/issues/4) [#23] (https://github.com/tecnico-softeng/es16tg_21-project/issues/23)  [#22] (https://github.com/tecnico-softeng/es16tg_21-project/issues/22) [#16] (https://github.com/tecnico-softeng/es16tg_21-project/issues/16)   |   
 | 76398  |  2  |  1  |  3  |  3  |  1  |  0  | [#15] (https://github.com/tecnico-softeng/es16tg_21-project/issues/15) [#3] (https://github.com/tecnico-softeng/es16tg_21-project/issues/3) [#21] (https://github.com/tecnico-softeng/es16tg_21-project/issues/21) [#24] (https://github.com/tecnico-softeng/es16tg_21-project/issues/24)   | [#15] (https://github.com/tecnico-softeng/es16tg_21-project/issues/15) [#3] (https://github.com/tecnico-softeng/es16tg_21-project/issues/3) [#21] (https://github.com/tecnico-softeng/es16tg_21-project/issues/21) [#24] (https://github.com/tecnico-softeng/es16tg_21-project/issues/24)  |  
 | 77998  |  0  |  0  |  0  |  0  |  0  |  0  |     |      |  
 | 77991  |  0  |  0  |  0  |  0  |  0  |  0  |       |      |  
