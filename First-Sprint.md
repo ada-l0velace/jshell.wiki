@@ -55,7 +55,7 @@
 
 77991 - No issue was completed though most of the work was done.
 
-77980 - 
+77980 - Both issues were almost completed on this planning week but with some errors.
 
 79767 - Both issues were completed on this planning week.
 
@@ -66,5 +66,5 @@
 | 76398  |  2  |  1  |  3  |  3  |  1  |  0  | [#15] (https://github.com/tecnico-softeng/es16tg_21-project/issues/15) [#3] (https://github.com/tecnico-softeng/es16tg_21-project/issues/3) [#21] (https://github.com/tecnico-softeng/es16tg_21-project/issues/21) [#24] (https://github.com/tecnico-softeng/es16tg_21-project/issues/24)   | [#15] (https://github.com/tecnico-softeng/es16tg_21-project/issues/15) [#3] (https://github.com/tecnico-softeng/es16tg_21-project/issues/3) [#21] (https://github.com/tecnico-softeng/es16tg_21-project/issues/21) [#24] (https://github.com/tecnico-softeng/es16tg_21-project/issues/24)  |  
 | 77998  |  0  |  0  |  2  |  2  |  0  |  0  |  [#11] (https://github.com/tecnico-softeng/es16tg_21-project/issues/11) [#12] (https://github.com/tecnico-softeng/es16tg_21-project/issues/12) [#13] (https://github.com/tecnico-softeng/es16tg_21-project/issues/13) [#14] (https://github.com/tecnico-softeng/es16tg_21-project/issues/14)   |   [#11] (https://github.com/tecnico-softeng/es16tg_21-project/issues/11) [#12] (https://github.com/tecnico-softeng/es16tg_21-project/issues/12) [#13] (https://github.com/tecnico-softeng/es16tg_21-project/issues/13) [#14] (https://github.com/tecnico-softeng/es16tg_21-project/issues/14)   |  
 | 77991  |  0.5 |  0  |  5  |  0  |  3  |  0.5  |  [#17] (https://github.com/tecnico-softeng/es16tg_21-project/issues/17) [#20] (https://github.com/tecnico-softeng/es16tg_21-project/issues/20)   |   [#6] (https://github.com/tecnico-softeng/es16tg_21-project/issues/6) [#17] (https://github.com/tecnico-softeng/es16tg_21-project/issues/17) [#20] (https://github.com/tecnico-softeng/es16tg_21-project/issues/20)    |  
-| 77980  |  0  |  0  |  0  |  0  |  5  |  1  |  [#19] (https://github.com/tecnico-softeng/es16tg_21-project/issues/19)   |       [#19] (https://github.com/tecnico-softeng/es16tg_21-project/issues/19) |  
+| 77980  |  0  |  0  |  0  |  0  |  5  |  1  | [#5] (https://github.com/tecnico-softeng/es16tg_21-project/issues/5) [#2] (https://github.com/tecnico-softeng/es16tg_21-project/issues/2) [#19] (https://github.com/tecnico-softeng/es16tg_21-project/issues/19)   |    [#5] (https://github.com/tecnico-softeng/es16tg_21-project/issues/5) [#2] (https://github.com/tecnico-softeng/es16tg_21-project/issues/2)   [#19] (https://github.com/tecnico-softeng/es16tg_21-project/issues/19) |  
 | 79767  | 0  |  0  |  2  |  3  |  1 |  2  |  [#18] (https://github.com/tecnico-softeng/es16tg_21-project/issues/18)   | [#18] (https://github.com/tecnico-softeng/es16tg_21-project/issues/18)    |  
