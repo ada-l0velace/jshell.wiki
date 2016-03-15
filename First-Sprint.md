@@ -53,7 +53,7 @@
 
 77998 - Implemented the removal of a file and directory using recursion. Some issues were still present but could be compiled.
 
-77991 - All the issues were completed on this planning. All code for this issues was tested.
+77991 - No issue was completed though most of the work was done.
 
 77980 - 
 
