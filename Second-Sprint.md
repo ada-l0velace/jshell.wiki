@@ -10,37 +10,47 @@
 ####UML: 
 <a href="https://github.com/tecnico-softeng/es16tg_21-project/blob/master/info/drive.png"><img src="https://github.com/tecnico-softeng/es16tg_21-project/blob/master/info/drive.png"></a>
   
-####Backlog:  
-
-1.  Login Entity [#1] (https://github.com/tecnico-softeng/es16tg_21-project/issues/1)    
-   1.1.  
-   1.1.  
-   1.1.  
-   1.1.  
-   1.1.  
-   1.1.  
-   1.1.  
-2.  Exceptions [#2] (https://github.com/tecnico-softeng/es16tg_21-project/issues/2)    
-3.  Import XML [#3] (https://github.com/tecnico-softeng/es16tg_21-project/issues/3)     
-4.  Export XML [#4] (https://github.com/tecnico-softeng/es16tg_21-project/issues/4)    
-5.  List Directory [#5] (https://github.com/tecnico-softeng/es16tg_21-project/issues/5) [#2] (https://github.com/tecnico-softeng/es16tg_21-project/issues/2)    
-6.  Read File Content [#6] (https://github.com/tecnico-softeng/es16tg_21-project/issues/6)    
-7.  Delete File (or Empty Directory) [#7] (https://github.com/tecnico-softeng/es16tg_21-project/issues/7)    
-8.  Username Validation [#8] (https://github.com/tecnico-softeng/es16tg_21-project/issues/8)    
-9.  Implement Singleton Manager [#9] (https://github.com/tecnico-softeng/es16tg_21-project/issues/9)    
-   9.1.  Manager can get his instance. [#11] (https://github.com/tecnico-softeng/es16tg_21-project/issues/11)     
-   9.2.  Manager creates users. [#12] (https://github.com/tecnico-softeng/es16tg_21-project/issues/12)     
-   9.3.  Manager deletes users. [#13] (https://github.com/tecnico-softeng/es16tg_21-project/issues/13)     
-   9.4.  Manager can check if a user exists. [#14] (https://github.com/tecnico-softeng/es16tg_21-project/issues/14)     
-   9.5.  Manager can ImportXml. [#15] (https://github.com/tecnico-softeng/es16tg_21-project/issues/15)     
-   9.6.  Manager can ExportXml. [#16] (https://github.com/tecnico-softeng/es16tg_21-project/issues/16)     
-   9.7.  Manager has a static logger. [#17] (https://github.com/tecnico-softeng/es16tg_21-project/issues/17)     
-   9.8.  RootDirectory Manager [#21] (https://github.com/tecnico-softeng/es16tg_21-project/issues/21)     
-   9.9.  Manager can get /home folder [#23] (https://github.com/tecnico-softeng/es16tg_21-project/issues/23)     
-10.  File has a unique ID [#18] (https://github.com/tecnico-softeng/es16tg_21-project/issues/10)     
-10.  File and Directory names must not contain [#19] (https://github.com/tecnico-softeng/es16tg_21-project/issues/19)     
-10.  Files must be unique in the same directory [#20] (https://github.com/tecnico-softeng/es16tg_21-project/issues/20)     
-10.  Implement Link file can find the path [#22] (https://github.com/tecnico-softeng/es16tg_21-project/issues/22)     
+####Backlog:
+  
+1.  Fix bad implementations/refactoring from First Spring [#25] (https://github.com/tecnico-softeng/es16tg_21-project/issues/25)    
+   1.1.  Specify DML login entity #63  
+   1.2.  Session entity #64  
+   1.3.  User can login #65  
+   1.4.  Session can be deleted #66  
+3.  Field Validation [#1] (https://github.com/tecnico-softeng/es16tg_21-project/issues/1)    
+   2.1.  
+   2.2.  
+4.  Login Entity [#1] (https://github.com/tecnico-softeng/es16tg_21-project/issues/1)    
+   4.1.  
+   4.2.  
+   4.3.  
+   4.4.  
+5.  Implement File Permissions [#2] (https://github.com/tecnico-softeng/es16tg_21-project/issues/2)    
+   5.1.  
+   5.2.  
+   5.3.  
+   5.4.  
+6.  Implement File Permissions [#2] (https://github.com/tecnico-softeng/es16tg_21-project/issues/2)    
+   6.1.  
+   6.2.  
+   6.3.  
+   6.4.  
+7.  Unit testing of service layer [#2] (https://github.com/tecnico-softeng/es16tg_21-project/issues/2)    
+   7.1.  
+   7.2.  
+   7.3.  
+   7.4.  
+   7.5.  
+   7.6.  
+   7.7.  
+8.  Implement Data Transfer Objects (DTO) [#2] (https://github.com/tecnico-softeng/es16tg_21-project/issues/2)    
+   8.1.  
+   8.2.  
+   8.3.  
+   8.4.  
+   8.5.  
+   8.6.  
+   8.7.  
 
 
 ####Planning: Week 02-03 to 09-03
