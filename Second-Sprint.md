@@ -20,7 +20,7 @@
 2.  Field Validation [#27] (https://github.com/tecnico-softeng/es16tg_21-project/issues/27)    
    2.1.  Username must have at least 3 characters [#36] (https://github.com/tecnico-softeng/es16tg_21-project/issues/36)  
    2.2.  Path must have a limit of 1024 characters [#37] (https://github.com/tecnico-softeng/es16tg_21-project/issues/37)  
-3.  Login Entity [#25] (https://github.com/tecnico-softeng/es16tg_21-project/issues/25)    
+3.  Login domain layer implementations [#25] (https://github.com/tecnico-softeng/es16tg_21-project/issues/25)    
    3.1.  Specify DML login entity [#63] (https://github.com/tecnico-softeng/es16tg_21-project/issues/63)  
    3.2.  Session entity [#64] (https://github.com/tecnico-softeng/es16tg_21-project/issues/64)  
    3.3.  User can login [#65] (https://github.com/tecnico-softeng/es16tg_21-project/issues/65)  
