@@ -91,7 +91,7 @@
 | 77998  |  0  |  0  |  0  |  0  |  0  |  0  |  0  |           |      |             |
 | 77991  |  0  |  0  |  0  |  0  |  0  |  0  |  0  |           |      |             |
 | 77980  |  0  |  0  |  0  |  0  |  0  |  0  |  0  |           |      |             |
-| 79767  |  2  |  2  |  0  |  0  |  1.5  |  0  |  0  |#36 #44 #58 #65           |      |             |
+| 79767  |  1  |  2  |  0  |  0  |  1  |  0  |  0  |#36 #44 #58 #65           | #36     |    3         |
 
 ###Retrospective: Week 23-03 to 29-03
 77939 - 
@@ -104,8 +104,7 @@
 
 77980 - 
 
-79767 - 
-
+79767 - Had to study to exam and hour change messed with the schedule
 
 ####Planning: Week 30-03 to 05-04
 | Number | Wed | Thu | Fri | Sat | Sun | Mon | Tue | To-Do     | Done | Total Hours |   
