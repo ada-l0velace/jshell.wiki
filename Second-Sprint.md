@@ -87,7 +87,7 @@
 | Number | Wed | Thu | Fri | Sat | Sun | Mon | Tue | To-Do     | Done | Total Hours |   
 | ------ |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---------:|:----:|:-----------:|    
 | 77939  |  0  |  0  |  1  |  0  |  0  |  0  |  0  | #39 #45 #53 #62 #70 |    |  2  |
-| 76398  |  0  |  0  |  0  |  0  |  0  |  0  |  3  |    #67 #61       |      |             |
+| 76398  |  0  |  0  |  0  |  0  |  0  |  0  |  3  |    #67 #61       |      |      4       |
 | 77998  |  0  |  0  |  0  |  0  |  0  |  0  |  0  |           |      |             |
 | 77991  |  0  |  0  |  0  |  0  |  0  |  0  |  0  |           |      |             |
 | 77980  |  0  |  0  |  0  |  0  |  0  |  0  |  0  |           |      |             |
@@ -96,7 +96,7 @@
 ###Retrospective: Week 23-03 to 29-03
 77939 - 
 
-76398 - 
+76398 - Fixed alot of issues from the first spring and couldn't finish the issues planned i will do extra time next to complete this issues and more. The fixes took more time than i expected.
 
 77998 - 
 
