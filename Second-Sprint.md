@@ -127,7 +127,7 @@
 
 77980 - Had to work for other classes
 
-79767 - 
+79767 - Had to studie couldnt work on the project
 
 
 ####Planning: Week 06-04 to 12-04
