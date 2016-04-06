@@ -113,7 +113,7 @@
 | 76398  |  0  |  0  |  0  |  0  |  0  |  0  |  0  |           |      |      0       |
 | 77998  |  0  |  0  |  0  |  0  |  0  |  0  |  0  |   #69 #66 #60 #56 #42 #33        |   0   |      0       |
 | 77991  |  0  |  0  |  0  |  0  |  1  |  0  |  0  |      #68 #59 #57 #43 #37 #35 #34 #46     |   0   |       1      |
-| 77980  |  0  |  0  |  0  |  0  |  0  |  0  |  0  |           |      |             |
+| 77980  |  0  |  0  |  0  |  0  |  0  |  0  |  0  |    #32 #40 #49 #54      |   0   |             |
 | 79767  |  0  |  0  |  0  |  0  |  0  |  0  |  0  |           |      |             |
 
 ###Retrospective: Week 30-03 to 05-04
@@ -125,7 +125,7 @@
 
 77991 - tried to solve previous problems but I lacked the proper knowledge of future implementations.
 
-77980 - 
+77980 - Had to work for other classes
 
 79767 - 
 
