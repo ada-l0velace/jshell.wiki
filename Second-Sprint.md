@@ -166,7 +166,9 @@
 
 ###Retrospective: Week 12-04 to 15-03
 77939 - 
+
 76398 - It took longer than expected because I had to finish work that was not mine.
+
 77998 - 
 
 77991 - 
