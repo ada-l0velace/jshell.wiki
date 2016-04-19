@@ -159,7 +159,7 @@
 | ------ |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---------:|:----:|:-----------:|    
 | 77939  |  0  |  0  |  0  |   #39 #45 #53 #62 #70        |      |             |
 | 76398  |  3  |  3  |  3  | #55 #52 #47 #41 #38      |   #55 #52 #47 #41 #38   |      12      |
-| 77998  |  0  |  0  |  0  |             |      |             |
+| 77998  |  3  |  3  |  0  |       #66 #60 #56 #42 #33      |   #66 #60 #56 #42 #33   |      6       |
 | 77991  |  2  |  0  |  0  |      #59 #57 #43 #46    |   #59 #57 #43 #46   |     6    |
 | 77980  |  3  |  0  |  0  |       #40 #49      |      |             |
 | 79767  |  0  |  0  |  0  |     #44 #48 #50      |     |             |
@@ -169,7 +169,7 @@
 
 76398 - It took longer than expected because I had to finish work that was not mine.
 
-77998 - 
+77998 - Did everything but some stuff wasn't well done.
 
 77991 - It took longer than expected because I underestimated the time necessary to do the work.
 
