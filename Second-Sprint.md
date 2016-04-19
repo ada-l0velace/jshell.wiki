@@ -161,7 +161,7 @@
 | 76398  |  3  |  3  |  3  | #55 #52 #47 #41 #38      |   #55 #52 #47 #41 #38   |      12      |
 | 77998  |  3  |  3  |  0  |       #66 #60 #56 #42 #33      |   #66 #60 #56 #42 #33   |      6       |
 | 77991  |  2  |  0  |  0  |      #59 #57 #43 #46    |   #59 #57 #43 #46   |     6    |
-| 77980  |  3  |  0  |  0  |       #40 #49      |      |             |
+| 77980  |  3  |  0  |  3  |       #40 #49      |   #40 #49   |      6       |
 | 79767  |  0  |  0  |  0  |     #44 #48 #50      |     |             |
 
 ###Retrospective: Week 12-04 to 15-03
@@ -173,6 +173,6 @@
 
 77991 - It took longer than expected because I underestimated the time necessary to do the work.
 
-77980 - 
+77980 - Had to correct some old errors and did everything that was expected
 
 79767 - 
