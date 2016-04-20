@@ -140,7 +140,7 @@
 | 77980  |  0  |  0  |  0  |  1  |  2  |  5  |  5  |     #32 #40 #49 #54      |   #32 #54   |      13       |
 | 79767  |  0  |  0  |  0  |  0  |  3  |  4  |  0  |     #36 #44 #48 #50 #58 #65      |    #36 #65 #58  |       7      |
 
-###Retrospective: Week 06-04 to 12-03
+###Retrospective: Week 06-04 to 12-04
 77939 - All issues almost completed
 
 76398 - Did more time than i was expected, all the issue are almost done.
@@ -164,7 +164,7 @@
 | 77980  |  3  |  0  |  3  |       #40 #49      |   #40 #49   |      6       |
 | 79767  |  0  |  0  |  0  |     #44 #48 #50      |     |             |
 
-###Retrospective: Week 12-04 to 15-03
+###Retrospective: Week 12-04 to 15-04
 77939 - Worked the expected but it took longer to complete everything
 
 76398 - It took longer than expected because I had to finish work that was not mine.
