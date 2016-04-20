@@ -6,6 +6,10 @@
 [77980 Inês Ferreira] (https://github.com/inestormenta),   
 [79767 Pedro Brás] (https://github.com/qwelas)   
 
+####UML: 
+<a href="https://github.com/tecnico-softeng/es16tg_21-project/blob/master/info/drive.png"><img src="https://github.com/tecnico-softeng/es16tg_21-project/blob/master/info/drive.png"></a>
+  
+####Backlog:
 1. User new implementations [#72] (https://github.com/tecnico-softeng/es16tg_21-project/issues/72)
 2. Corrections to Previous Sprint [#71] (https://github.com/tecnico-softeng/es16tg_21-project/issues/71)
 3. Service Layer [#78] (https://github.com/tecnico-softeng/es16tg_21-project/issues/78)
