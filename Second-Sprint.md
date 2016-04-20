@@ -165,7 +165,7 @@
 | 79767  |  0  |  0  |  0  |     #44 #48 #50      |     |             |
 
 ###Retrospective: Week 12-04 to 15-03
-77939 - 
+77939 - Worked the expected but it took longer to complete everything
 
 76398 - It took longer than expected because I had to finish work that was not mine.
 
