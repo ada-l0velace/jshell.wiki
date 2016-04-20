@@ -94,7 +94,7 @@
 | 79767  |  1  |  2  |  0  |  0  |  1  |  0  |  0  |#36 #44 #58 #65           | #36     |    3         |
 
 ###Retrospective: Week 23-03 to 29-03
-77939 - 
+77939 - Exam's week, tried working a little though
 
 76398 - Fixed alot of issues from the first spring and couldn't finish the issues planned i will do extra time next to complete this issues and more. The fixes took more time than i expected.
 
@@ -157,7 +157,7 @@
 ####Planning: Week 12-04 to 15-04
 | Number | Wed | Thu | Fri | To-Do     | Done | Total Hours |   
 | ------ |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---------:|:----:|:-----------:|    
-| 77939  |  0  |  0  |  0  |   #39 #45 #53 #62 #70        |      |             |
+| 77939  |  4  |  4  |  1  |   #39 #45 #53 #62 #70        |   #39 #45 #53  |    9         |
 | 76398  |  3  |  3  |  3  | #55 #52 #47 #41 #38      |   #55 #52 #47 #41 #38   |      12      |
 | 77998  |  3  |  3  |  0  |       #66 #60 #56 #42 #33      |   #66 #60 #56 #42 #33   |      6       |
 | 77991  |  2  |  0  |  0  |      #59 #57 #43 #46    |   #59 #57 #43 #46   |     6    |
