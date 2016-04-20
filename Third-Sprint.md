@@ -12,8 +12,14 @@
 ####Backlog:
 1. User new implementations [#72] (https://github.com/tecnico-softeng/es16tg_21-project/issues/72)    
 2. Corrections to Previous Sprint [#71] (https://github.com/tecnico-softeng/es16tg_21-project/issues/71)    
+    2.1 Refactor CreateFile Service [#77] (https://github.com/tecnico-softeng/es16tg_21-project/issues/77)           
+    2.2 Fix methods  without tokens authorizations [#76] (https://github.com/tecnico-softeng/es16tg_21-project/issues/76)    
+    2.3 Bug that causes makes all tests to fail on second run of cobertura plugin [#75] (https://github.com/tecnico-softeng/es16tg_21-project/issues/75)    
+    2.4 ReadPlainFile Service Refactor [#74] (https://github.com/tecnico-softeng/es16tg_21-project/issues/74)    
+    2.5 Expired logins aren't being removed at login [#73] (https://github.com/tecnico-softeng/es16tg_21-project/issues/73)    
 3. Service Layer [#78] (https://github.com/tecnico-softeng/es16tg_21-project/issues/78)    
-    3.1 Add a environment variable [#79] (https://github.com/tecnico-softeng/es16tg_21-project/issues/79)    
+    3.6 File execution service [#80] (https://github.com/tecnico-softeng/es16tg_21-project/issues/80)    
+    3.7 Add a environment variable [#79] (https://github.com/tecnico-softeng/es16tg_21-project/issues/79)    
 
 ####Planning: Week 06-04 to 12-04
 | Number | Sat | Sun | Mon | Tue |   To-Do   | Done | Total Hours |   
