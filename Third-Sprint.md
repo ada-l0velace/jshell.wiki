@@ -6,6 +6,10 @@
 [77980 Inês Ferreira] (https://github.com/inestormenta),   
 [79767 Pedro Brás] (https://github.com/qwelas)   
 
+1. User new implementations [#72] (https://github.com/tecnico-softeng/es16tg_21-project/issues/72)
+2. Corrections to Previous Sprint [#71] (https://github.com/tecnico-softeng/es16tg_21-project/issues/71)
+3. Service Layer [#78] (https://github.com/tecnico-softeng/es16tg_21-project/issues/78)
+    3.1 Add a environment variable [#79] (https://github.com/tecnico-softeng/es16tg_21-project/issues/79)
 
 ####Planning: Week 06-04 to 12-04
 | Number | Sat | Sun | Mon | Tue |   To-Do   | Done | Total Hours |   
@@ -29,3 +33,4 @@
 77980 - 
 
 79767 - 
+
