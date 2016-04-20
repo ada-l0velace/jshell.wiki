@@ -162,7 +162,7 @@
 | 77998  |  3  |  3  |  0  |       #66 #60 #56 #42 #33      |   #66 #60 #56 #42 #33   |      6       |
 | 77991  |  2  |  0  |  0  |      #59 #57 #43 #46    |   #59 #57 #43 #46   |     6    |
 | 77980  |  3  |  0  |  3  |       #40 #49      |   #40 #49   |      6       |
-| 79767  |  0  |  0  |  0  |     #44 #48 #50      |     |             |
+| 79767  |  3  |  0  |  2  |     #44 #48 #50      |   #44 #48 #50  |             |
 
 ###Retrospective: Week 12-04 to 15-04
 77939 - Worked the expected but it took longer to complete everything
@@ -175,4 +175,4 @@
 
 77980 - Had to correct some old errors and did everything that was expected
 
-79767 - 
+79767 - Health problems made that I couldnt finish all that was assigned so I asked for help
