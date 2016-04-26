@@ -74,8 +74,8 @@
 ####Planning: Week 20-04 to 26-04
 | Number | Wed | Thu | Fri | Sat | Sun | Mon | Tue | To-Do     | Done | Total Hours |   
 | ------ |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---------:|:----:|:-----------:|    
-| 77939  |  0  |  0  |  0  |  0  |  0  |  0  |  0  |    #95    | #95  |             |
-| 76398  |  0  |  0  |  0  |  0  |  0  |  0  |  0  |           |      |             |
+| 77939  |  0  |  0  |  0  |  0  |  0  |  0  |  0  |           |      |             |
+| 76398  |  1  |  0  |  2  |  2  |  1  |  0  |  2  |    #95    | #95  |    8.5      |
 | 77998  |  0  |  0  |  0  |  0  |  0  |  0  |  0  |           |      |             |
 | 77991  |  0  |  0  |  0  |  0  |  0  |  0  |  0  |           |      |             |
 | 77980  |  0  |  0  |  0  |  0  |  0  |  0  |  0  |           |      |             |
@@ -84,7 +84,8 @@
 ###Retrospective: Week 20-04 to 26-04
 77939 - 
 
-76398 - 
+76398 - Done everything was supposed to this week and implemented and had time to implement the bases classes for
+test first tests.
 
 77998 - 
 
