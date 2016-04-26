@@ -31,6 +31,7 @@
 4. Service Layer Tests [#103] (https://github.com/tecnico-softeng/es16tg_21-project/issues/103)    
 	4.1 File execution service tests [#105] (https://github.com/tecnico-softeng/es16tg_21-project/issues/105)    
 	4.2 Add a environment variable unit tests [#104] (https://github.com/tecnico-softeng/es16tg_21-project/issues/104)    
+        4.3 Environment Variable Dto [#106] (https://github.com/tecnico-softeng/es16tg_21-project/issues/106)     
 5. Development Tests [#100] (https://github.com/tecnico-softeng/es16tg_21-project/issues/100)    
 	5.1 System tests [#93] (https://github.com/tecnico-softeng/es16tg_21-project/issues/93)    
 	5.2 System Integration tests [#92] (https://github.com/tecnico-softeng/es16tg_21-project/issues/92)    
