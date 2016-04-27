@@ -53,7 +53,7 @@
 | ------ |:---:|:---:|:---:|:---:|:---------:|:----:|:-----------:|    
 | 77939  |  0  |  0  |  0  |  4  |    #73 #74 #75 #76 #77    | #73 #74 #75 #76 #77  |      5      |        
 | 76398  |  0  |  0  |  0  |  0  |           |      |             |
-| 77998  |  0  |  0  |  0  |  0  |           |      |             |
+| 77998  |  0  |  0  |  0  |  0  |           |      |     0        |
 | 77991  |  0  |  0  |  0  |  0  |           |      |     0       |
 | 77980  |  0  |  0  |  0  |  0  |           |      |             |
 | 79767  |  0  |  0  |  0  |  0  |           |      |       0      |
@@ -63,7 +63,7 @@
 
 76398 - Fixed alot of things that needed to be done for second sprint. Complete everything to be done on this week.
 
-77998 - 
+77998 - Had to study so I did not do anything this week
 
 77991 - 
 
@@ -77,7 +77,7 @@
 | ------ |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---------:|:----:|:-----------:|    
 | 77939  |  0  |  0  |  0  |  0  |  0  |  0  |  0  |           |      |             |
 | 76398  |  1  |  0  |  2  |  2  |  1  |  0  |  2  |    #95    | #95  |    8.5      |
-| 77998  |  0  |  0  |  0  |  0  |  0  |  0  |  0  |           |      |             |
+| 77998  |  0  |  0  |  0  |  0  |  0  |  0  |  0  |      #99     |  #99    |       1      |
 | 77991  |  0  |  0  |  0  |  0  |  0  |  2  |  0  |           |      |       2     |
 | 77980  |  0  |  0  |  0  |  0  |  0  |  0  |  0  |           |      |             |
 | 79767  |  0  |  0  |  0  |  0  |  2  |  0  |  1  |    #97 #98       |      |             |
@@ -88,7 +88,7 @@
 76398 - Done everything was supposed to be done this week. Still had extra time to implement the base classes for
 test first tests.
 
-77998 - 
+77998 - Completed coverage of write plain file.
 
 77991 - corrected some stuff but it was not ready for the other members to have.
 
