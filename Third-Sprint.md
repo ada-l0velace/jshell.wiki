@@ -80,7 +80,7 @@
 | 77998  |  0  |  0  |  0  |  0  |  0  |  0  |  0  |      #99     |  #99    |       1      |
 | 77991  |  0  |  0  |  0  |  0  |  0  |  2  |  0  |           |      |       2     |
 | 77980  |  0  |  0  |  0  |  0  |  3  |  0  |  0  |     #96      |   #96   |      3       |
-| 79767  |  0  |  0  |  0  |  0  |  2  |  0  |  1  |    #97 #98       |      |             |
+| 79767  |  0  |  0  |  0  |  0  |  2  |  0  |  1  |    #97 #98       |      |     3        |
 
 ###Retrospective: Week 20-04 to 26-04
 77939 - Created new tests and the executeFilePermissions and its exception
@@ -94,7 +94,7 @@ test first tests.
 
 77980 - Completed coverage of DeleteFile Tests
 
-79767 - 
+79767 - I took more time than expected
 
 
 ####Planning: Week 27-04 to 03-05
