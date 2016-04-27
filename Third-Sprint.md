@@ -85,7 +85,7 @@
 ###Retrospective: Week 20-04 to 26-04
 77939 - 
 
-76398 - Done everything was supposed to this week and implemented and had time to implement the bases classes for
+76398 - Done everything was supposed to be done this week. Still had extra time to implement the base classes for
 test first tests.
 
 77998 - 
