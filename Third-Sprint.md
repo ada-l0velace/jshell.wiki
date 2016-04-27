@@ -75,7 +75,7 @@
 ####Planning: Week 20-04 to 26-04
 | Number | Wed | Thu | Fri | Sat | Sun | Mon | Tue | To-Do     | Done | Total Hours |   
 | ------ |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---------:|:----:|:-----------:|    
-| 77939  |  0  |  0  |  2  |  1  |  2  |  2  |  0  |           |      |             |
+| 77939  |  0  |  0  |  0  |  1  |  2  |  0  |  0  |    #70 #62       |  #70 #62   |     3        |
 | 76398  |  1  |  0  |  2  |  2  |  1  |  0  |  2  |    #95    | #95  |    8.5      |
 | 77998  |  0  |  0  |  0  |  0  |  0  |  0  |  0  |      #99     |  #99    |       1      |
 | 77991  |  0  |  0  |  0  |  0  |  0  |  2  |  0  |           |      |       2     |
@@ -83,7 +83,7 @@
 | 79767  |  0  |  0  |  0  |  0  |  2  |  0  |  1  |    #97 #98       |      |             |
 
 ###Retrospective: Week 20-04 to 26-04
-77939 - 
+77939 - Created new tests and the executeFilePermissions and its exception
 
 76398 - Done everything was supposed to be done this week. Still had extra time to implement the base classes for
 test first tests.
@@ -100,7 +100,7 @@ test first tests.
 ####Planning: Week 27-04 to 03-05
 | Number | Wed | Thu | Fri | Sat | Sun | Mon | Tue | To-Do     | Done | Total Hours |   
 | ------ |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---------:|:----:|:-----------:|    
-| 77939  |  0  |  0  |  0  |  0  |  0  |  0  |  0  |           |      |             |
+| 77939  |  0  |  0  |  2  |  2  |  2  |  0  |  0  |  #101 #90 |      |             |
 | 76398  |  0  |  0  |  0  |  3  |  3  |  3  |  3  |  #94 #91  |      |             |
 | 77998  |  0  |  0  |  0  |  0  |  0  |  0  |  0  |           |      |             |
 | 77991  |  0  |  0  |  0  |  0  |  0  |  0  |  0  |           |      |             |
