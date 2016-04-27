@@ -79,7 +79,7 @@
 | 76398  |  1  |  0  |  2  |  2  |  1  |  0  |  2  |    #95    | #95  |    8.5      |
 | 77998  |  0  |  0  |  0  |  0  |  0  |  0  |  0  |      #99     |  #99    |       1      |
 | 77991  |  0  |  0  |  0  |  0  |  0  |  2  |  0  |           |      |       2     |
-| 77980  |  0  |  0  |  0  |  0  |  3  |  0  |  0  |     #49      |   #49   |      3       |
+| 77980  |  0  |  0  |  0  |  0  |  3  |  0  |  0  |     #96      |   #96   |      3       |
 | 79767  |  0  |  0  |  0  |  0  |  2  |  0  |  1  |    #97 #98       |      |             |
 
 ###Retrospective: Week 20-04 to 26-04
@@ -92,7 +92,7 @@ test first tests.
 
 77991 - corrected some stuff but it was not ready for the other members to have.
 
-77980 - Added some tests that should exist on the second sprint
+77980 - Completed coverage of DeleteFile Tests
 
 79767 - 
 
