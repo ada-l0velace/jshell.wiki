@@ -104,7 +104,7 @@ test first tests.
 | 76398  |  0  |  0  |  0  |  3  |  3  |  3  |  3  |  #94 #91 #110 #107 #108  |   #110 #107 #108   |      8       |
 | 77998  |  0  |  0  |  0  |  0  |  2  |  1  |  2  |  #99 #105 |      |             |
 | 77991  |  0  |  0  |  0  |  0  |  0  |  3  |  0  |  #104     |   #104   |      3       |
-| 77980  |  0  |  0  |  0  |  0  |  0  |  0  |  0  |           |      |             |
+| 77980  |  0  |  0  |  0  |  0  |  0  |  3  |  0  |    #100   |   #100   |      3       |
 | 79767  |  0  |  0  |  0  |  0  |  3  |  2  |  2  | #97 #93         | #97 #93     |      7       |
 
 ###Retrospective: Week 27-04 to 03-05
@@ -116,7 +116,7 @@ test first tests.
 
 77991 - The work expected for the week was made according to plan.
 
-77980 - 
+77980 - Expected to have the tests done but was difficult to work this week. 
 
 79767 - Went acording to plan
 
