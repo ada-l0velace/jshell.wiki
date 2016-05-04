@@ -105,7 +105,7 @@ test first tests.
 | 77998  |  0  |  0  |  0  |  0  |  2  |  1  |  2  |  #99 #105 |      |             |
 | 77991  |  0  |  0  |  0  |  0  |  0  |  3  |  0  |  #104     |      |             |
 | 77980  |  0  |  0  |  0  |  0  |  0  |  0  |  0  |           |      |             |
-| 79767  |  0  |  0  |  0  |  0  |  3  |  2  |  2  | #97 #93         |      |             |
+| 79767  |  0  |  0  |  0  |  0  |  3  |  2  |  2  | #97 #93         | #97 #93     |      7       |
 
 ###Retrospective: Week 27-04 to 03-05
 77939 - 
@@ -118,7 +118,7 @@ test first tests.
 
 77980 - 
 
-79767 - 
+79767 - Went acording to plan
 
 ####Planning: Week 04-05 to 10-05
 | Number | Wed | Thu | Fri | Sat | Sun | Mon | Tue | To-Do     | Done | Total Hours |   
