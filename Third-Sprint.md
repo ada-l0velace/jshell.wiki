@@ -110,7 +110,7 @@ test first tests.
 ###Retrospective: Week 27-04 to 03-05
 77939 - Completed tests for loginuser.
 
-76398 - 
+76398 - Completed most of the issue still need to work on some more tests.
 
 77998 - Closed coverage of write plainfile and testes for execute file almost done.
 
@@ -124,7 +124,7 @@ test first tests.
 | Number | Wed | Thu | Fri | Sat | Sun | Mon | Tue | To-Do     | Done | Total Hours |   
 | ------ |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---------:|:----:|:-----------:|    
 | 77939  |  2  |  2  |  1  |  2  |  1  |  0  |  1  |  #101         |      |             |
-| 76398  |  1  |  1  |  1  |  2  |  2  |  1  |  3  |  #82      |      |             |
+| 76398  |  1  |  1  |  1  |  2  |  2  |  1  |  3  |  #82 #94 #91     |      |             |
 | 77998  |  1  |  0  |  0  |  0  |  0  |  0  |  0  |  #105        |      |             |
 | 77991  |  0  |  0  |  0  |  0  |  0  |  0  |  0  |           |      |             |
 | 77980  |  0  |  0  |  0  |  0  |  0  |  0  |  0  |           |      |             |
