@@ -133,7 +133,7 @@ test first tests.
 ###Retrospective: Week 04-05 to 10-05
 77939 - 
 
-76398 - 
+76398 - Almost done all the issues only missing the multiple guest sessions problem.
 
 77998 - Finished Issue #105 and Started working on remaining issues.
 
@@ -143,15 +143,15 @@ test first tests.
 
 79767 - 
 
-####Planning: Week 11-04 to 15-05
-| Number | Wed | Thu | Fri | Sat | Sun | To-Do     | Done | Total Hours |   
-| ------ |:---:|:---:|:---:|:---:|:---:|:---------:|:----:|:-----------:|    
-| 77939  |  0  |  0  |  0  |  0  |  0  |           |      |             |
-| 76398  |  0  |  0  |  0  |  0  |  0  |           |      |             |
-| 77998  |  0  |  0  |  0  |  0  |  0  |           |      |             |
-| 77991  |  0  |  0  |  0  |  0  |  0  |           |      |             |
-| 77980  |  0  |  0  |  0  |  0  |  0  |           |      |             |
-| 79767  |  0  |  0  |  0  |  0  |  0  |           |      |             |
+####Planning: Week 11-04 to 13-05
+| Number | Wed | Thu | Fri |To-Do | Done | Total Hours |   
+| ------ |:---:|:---:|:---:|:----:|:----:|:----:|:----:|    
+| 77939  |  0  |  0  |  0  |      |      |      |      |
+| 76398  |  0  |  0  |  0  |      |      |      |      |
+| 77998  |  0  |  0  |  0  |      |      |      |      |
+| 77991  |  0  |  0  |  0  |      |      |      |      |
+| 77980  |  0  |  0  |  0  |      |      |      |      |
+| 79767  |  0  |  0  |  0  |      |      |      |      |
 
 ###Retrospective: Week 11-04 to 15-05
 77939 - 
