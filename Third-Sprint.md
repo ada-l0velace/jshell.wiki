@@ -126,7 +126,7 @@ test first tests.
 | 77939  |  2  |  2  |  1  |  2  |  1  |  0  |  1  |  #101         |      |             |
 | 76398  |  1  |  1  |  1  |  2  |  2  |  1  |  3  |  #82 #94 #91     |   #82 #91   |      6       |
 | 77998  |  1  |  0  |  1  |  1  |  0  |  1  |  0  |  #105        |   #105   |       6      |
-| 77991  |  0  |  0  |  0  |  0  |  0  |  0  |  0  |           |      |             |
+| 77991  |  0  |  0  |  0  |  0  |  3  |  2  |  0  |  #104 #88 #85   |   #104 #88 #85    |       5      |
 | 77980  |  0  |  0  |  0  |  0  |  0  |  0  |  0  |           |      |             |
 | 79767  |  0  |  0  |  0  |  0  |  0  |  0  |  0  |           |      |             |
 
@@ -137,7 +137,7 @@ test first tests.
 
 77998 - Finished Issue #105 and Started working on remaining issues.
 
-77991 - 
+77991 - Finished everything, waiting for the rest of the group to bug test all
 
 77980 - 
 
