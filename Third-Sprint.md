@@ -123,7 +123,7 @@ test first tests.
 ####Planning: Week 04-05 to 10-05
 | Number | Wed | Thu | Fri | Sat | Sun | Mon | Tue | To-Do     | Done | Total Hours |   
 | ------ |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---------:|:----:|:-----------:|    
-| 77939  |  2  |  2  |  1  |  2  |  1  |  0  |  1  |  #101         |      |             |
+| 77939  |  2  |  2  |  1  |  2  |  1  |  0  |  1  |  #101         |    #  |     6        |
 | 76398  |  1  |  1  |  1  |  2  |  2  |  1  |  3  |  #82 #94 #91     |   #82 #91   |      6       |
 | 77998  |  1  |  0  |  1  |  1  |  0  |  1  |  0  |  #105        |   #105   |       6      |
 | 77991  |  0  |  0  |  0  |  0  |  3  |  2  |  0  |  #104 #88 #85   |   #104 #88 #85    |       5      |
@@ -131,7 +131,7 @@ test first tests.
 | 79767  |  0  |  0  |  2  |  1  |  0  |  0  |  0  |    #93        |   #93    |       3      |
 
 ###Retrospective: Week 04-05 to 10-05
-77939 - 
+77939 - Almost finished with all issues
 
 76398 - Almost done all the issues only missing the multiple guest sessions problem.
 
@@ -146,7 +146,7 @@ test first tests.
 ####Planning: Week 11-04 to 13-05
 | Number | Wed | Thu | Fri |To-Do | Done | Total Hours |   
 | ------ |:---:|:---:|:---:|:----:|:----:|:----:|:----:|    
-| 77939  |  0  |  0  |  0  |      |      |      |      |
+| 77939  |  3  |  5  |  3  | #80 #101 #90 #83 |      |      |      |
 | 76398  |  3  |  3  |  5  | #94  |      |      |      |
 | 77998  |  0  |  0  |  0  |      |      |      |      |
 | 77991  |  0  |  0  |  0  |      |      |      |      |
