@@ -127,7 +127,7 @@ test first tests.
 | 76398  |  1  |  1  |  1  |  2  |  2  |  1  |  3  |  #82 #94 #91     |   #82 #91   |      6       |
 | 77998  |  1  |  0  |  1  |  1  |  0  |  1  |  0  |  #105        |   #105   |       6      |
 | 77991  |  0  |  0  |  0  |  0  |  3  |  2  |  0  |  #104 #88 #85   |   #104 #88 #85    |       5      |
-| 77980  |  0  |  0  |  0  |  0  |  0  |  0  |  0  |           |      |             |
+| 77980  |  1  |  2  |  0  |  0  |  0  |  0  |  3  |      #84 #92     |   #84   |       6      |
 | 79767  |  0  |  0  |  2  |  1  |  0  |  0  |  0  |    #93        |   #93    |       3      |
 
 ###Retrospective: Week 04-05 to 10-05
@@ -139,7 +139,7 @@ test first tests.
 
 77991 - Finished everything, waiting for the rest of the group to bug test all
 
-77980 - 
+77980 - Finished issue #84 and the rest is almost done.
 
 79767 - Finished all the tests, started to do the rest of issues.
 
