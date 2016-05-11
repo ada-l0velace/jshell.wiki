@@ -128,7 +128,7 @@ test first tests.
 | 77998  |  1  |  0  |  1  |  1  |  0  |  1  |  0  |  #105        |   #105   |       6      |
 | 77991  |  0  |  0  |  0  |  0  |  3  |  2  |  0  |  #104 #88 #85   |   #104 #88 #85    |       5      |
 | 77980  |  0  |  0  |  0  |  0  |  0  |  0  |  0  |           |      |             |
-| 79767  |  0  |  0  |  0  |  0  |  0  |  0  |  0  |           |      |             |
+| 79767  |  0  |  0  |  2  |  1  |  0  |  0  |  0  |    #93        |   #93    |       3      |
 
 ###Retrospective: Week 04-05 to 10-05
 77939 - 
@@ -141,7 +141,7 @@ test first tests.
 
 77980 - 
 
-79767 - 
+79767 - Finished all the tests, started to do the rest of issues.
 
 ####Planning: Week 11-04 to 13-05
 | Number | Wed | Thu | Fri |To-Do | Done | Total Hours |   
@@ -151,7 +151,7 @@ test first tests.
 | 77998  |  0  |  0  |  0  |      |      |      |      |
 | 77991  |  0  |  0  |  0  |      |      |      |      |
 | 77980  |  0  |  0  |  0  |      |      |      |      |
-| 79767  |  0  |  0  |  0  |      |      |      |      |
+| 79767  |  3  |  4  |  3  | #86 #106     |      |      |      |
 
 ###Retrospective: Week 11-04 to 15-05
 77939 - 
