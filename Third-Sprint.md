@@ -150,7 +150,7 @@ test first tests.
 | 76398  |  3  |  3  |  5  | #94  |  #94    |   5   |   3   |
 | 77998  |  0  |  0  |  0  |      |      |      |   0   |
 | 77991  |  0  |  0  |  0  |      |      |      |   0   |
-| 77980  |  0  |  0  |  0  |      |      |      |   0   |
+| 77980  |  3  |  3  |  0  |  #92    |  #92    |   6   |   0   |
 | 79767  |  3  |  4  |  3  | #86 #106     |    #86 #106  |  5    |    3  |
 
 ###Retrospective: Week 11-04 to 15-05
@@ -162,6 +162,6 @@ test first tests.
 
 77991 - 
 
-77980 - 
+77980 - Finished everything.
 
 79767 - Finished everything earlier than expected
