@@ -154,7 +154,7 @@ test first tests.
 | 79767  |  3  |  4  |  3  | #86 #106     |    #86 #106  |  5    |    3  |
 
 ###Retrospective: Week 11-04 to 15-05
-77939 - 
+77939 - Almost everything coompleted
 
 76398 - Everything was completed to this week
 
